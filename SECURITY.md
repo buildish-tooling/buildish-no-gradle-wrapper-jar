@@ -24,7 +24,11 @@ be represented as a published component release.
 
 Security reports affecting the current development branch are welcome. State
 the exact revision and whether the report concerns implemented behavior or the
-documented contract.
+documented contract. Once releases are published, only the latest final release
+receives security fixes. Before 1.0, a fix may require upgrading to a new minor
+version that includes breaking changes. The project-wide support and disclosure
+policy is on the Buildish
+[Security page](https://buildish.org/community/security/).
 
 ## Reporting a vulnerability
 
